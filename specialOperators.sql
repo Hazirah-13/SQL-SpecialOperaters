@@ -1,7 +1,3 @@
--- TASK :
--- LOGICAL OPERATORS
--- AND Operator:
-
 -- 1. WAQTD (Write a Query To Display) details of the employees who are earning a salary more than 300 in department number 20.
 select * from employees where sal>300 and dept_no=20;
 -- 2. WAQTD names of the employees along with their salaries who are earning more than 1200 and were hired before 1982.
